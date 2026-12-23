@@ -10,7 +10,7 @@ On a NAS, the Server and the Home are **two separate Docker apps**. Run only the
 
 - A NAS that runs Docker Compose apps (for example TrueNAS SCALE), 64-bit x86 or ARM
 - At least 2 GB of RAM for both apps together
-- A folder for your media (mounted read-only) and one data folder for each app
+- A folder for your media and one data folder for each app. The media folder can be mounted read-only; a folder you want to add to with your own download tools must be writable
 
 ## The images
 
