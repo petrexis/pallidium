@@ -14,8 +14,25 @@ flowchart LR
   E -- no --> G["Converted while<br/>you watch"]
 ```
 
-The Server only reads your files. When a device cannot play a format, the Server converts it on the fly, using your graphics
-hardware where that is supported.
+The Server never changes or removes the files that are already in your folders. When a device cannot play a format, the Server converts it
+on the fly, using your graphics hardware where that is supported.
+
+## Adding with your own download tools
+
+You can add to your library with a download tool that you install and run yourself, such as JDownloader or qBittorrent. It is off until you
+switch it on in the Server's control panel and install the plug-in for your tool.
+
+```mermaid
+flowchart LR
+  A["You give it what<br/>you want added"] --> B["You check what was found<br/>and how it is named"]
+  B --> C["Your tool fetches it"]
+  C --> D["Your virus scanner<br/>checks it, if you set one up"]
+  D --> E["It is named and placed<br/>in your library"]
+```
+
+- Only new files are written, into the folders you chose for them.
+- What you type is encrypted in your browser for your Server. The hub passes it on and does not store it.
+- Add only what you have the right to.
 
 ## How video reaches you
 

@@ -25,13 +25,25 @@
 
 ## Why Pallidium
 
-- **Your library stays yours.** Your files stay on your disks. Pallidium reads them and never changes them.
+- **Your library stays yours.** Your files stay on your disks. Pallidium never changes or removes the files that are already there.
 - **It looks after itself.** Point it at a folder: it recognises films and series and fetches posters, descriptions and cast.
+- **Add with your own tools.** Add to your library with your own download tools, such as JDownloader or qBittorrent. You check what was found and how it is named before it is added.
 - **Plays where you are.** In a browser, on your TV through Chromecast, and later in our own phone and TV apps.
 - **Remembers everything.** What you watched, when, how you rated it, with statistics of your own viewing.
 - **For the whole household.** Everyone gets a profile; you decide who sees what.
 - **Share with friends.** Give a friend access to a library, with limits you choose.
 - **Runs your way.** One PC, a NAS, a rented server, or just a browser.
+
+## Adding to your library
+
+Pallidium has no content of its own and does not look for any. If you already use a download tool, such as JDownloader or qBittorrent, you can
+connect it to your Server with a plug-in and use it from the web app:
+
+1. Give it what you want added.
+2. Check what was found, choose what you want and how it is named.
+3. The files are placed in your library and recognised like the rest. A virus scanner you choose can check them first.
+
+It is off until you switch it on. Add only what you have the right to.
 
 ## A quick look
 
