@@ -12,7 +12,6 @@
 ![Home](assets/badges/home.svg)
 ![Relay](assets/badges/relay.svg)
 ![Android](assets/badges/android.svg)
-![Android TV](assets/badges/android-tv.svg)
 
 [Download](https://get.pallidium.cz) · [How it works](docs/how-it-works.md) · [Choose your setup](docs/setups.md) · [NAS](docs/nas.md) · [Relay](docs/relay.md)
 
@@ -28,7 +27,7 @@
 - **Your library stays yours.** Your files stay on your disks. Pallidium never changes or removes the files that are already there.
 - **It looks after itself.** Point it at a folder: it recognises films and series and fetches posters, descriptions and cast.
 - **Add with your own tools.** Add to your library with your own download tools, such as JDownloader or qBittorrent. You check what was found and how it is named before it is added.
-- **Plays where you are.** In a browser, on your TV through Chromecast, and later in our own phone and TV apps.
+- **Plays where you are.** In a browser, on your TV through Chromecast, and later in our own phone and tablet app.
 - **Remembers everything.** What you watched, when, how you rated it, with statistics of your own viewing.
 - **For the whole household.** Everyone gets a profile; you decide who sees what.
 - **Share with friends.** Give a friend access to a library, with limits you choose.
@@ -68,7 +67,7 @@ You only install what you need.
 | **Home** | Your household's own web app, users and profiles | Your PC or NAS |
 | **Hub** `pallidium.cz` | Accounts, friends, sharing and access from anywhere. Nothing to install | Run by us |
 | **Relay** | Carries your video to you when you are away | A rented server (VPS) |
-| **Apps** *(planned)* | Phone, tablet and Google TV | Android |
+| **App** *(planned)* | Phone and tablet | Android |
 
 ```mermaid
 flowchart LR
@@ -100,7 +99,7 @@ Each one is explained in [Choose your setup](docs/setups.md).
 ## Built with
 
 Java and FFmpeg for the server side, React for the web app, PostgreSQL for the hub, an embedded database for Server and Home,
-Docker for NAS and relay installs, native installers for Windows, Linux and macOS.
+Docker for NAS and relay installs, native installers for Windows and Linux.
 
 ## Get it
 
