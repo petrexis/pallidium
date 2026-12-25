@@ -5,6 +5,8 @@
 On a PC there is one installer. It offers two components: the **Server** (selected) and the **Home** (optional). You can add the
 Home later by running the installer again.
 
+The hub at `pallidium.cz` is invite only for now: a hub account needs an invitation. Setup B works without one.
+
 ## A. Server only, managed from the hub
 
 The simplest way. Your PC runs the Server; you add libraries and watch at `pallidium.cz`.

@@ -65,7 +65,7 @@ You only install what you need.
 |---|---|---|
 | **Server** | Reads your disks, streams and converts video | Your PC or NAS |
 | **Home** | Your household's own web app, users and profiles | Your PC or NAS |
-| **Hub** `pallidium.cz` | Accounts, friends, sharing and access from anywhere. Nothing to install | Run by us |
+| **Hub** `pallidium.cz` | Accounts, friends, sharing and access from anywhere. Nothing to install. Invite only for now | Run by us |
 | **Relay** | Carries your video to you when you are away | A rented server (VPS) |
 | **App** *(planned)* | Phone and tablet | Android |
 
